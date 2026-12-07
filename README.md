@@ -11,7 +11,7 @@ Mall4cloud-uniapp 是 Mall4cloud 开源版微服务 B2B2C 商城系统配套的 
 - 适用范围：本仓库是 Mall4cloud 开源版微服务商城配套的 uni-app 用户端，适合学习、评估和二次开发。
 - 企业范围：完整微服务后端、企业版本、企业私有化交付、商业授权和售后支持应参考 Mall4cloud 主仓库与 Mall4j 官网。
 - 技术说明：本仓库基于 Vue3、Vite 和 uni-app 构建，配套已升级到 Spring Boot 4 的 Mall4cloud 微服务后端。
-- 相关链接：[Mall4cloud 主仓库](https://gitee.com/gz-yami/mall4cloud)、[官网](https://www.mall4j.com)。
+- 相关链接：[Mall4cloud 主仓库](https://gitee.com/gz-yami/mall4cloud)、[官网](https://www.mall4ai.com)。
 
 ## 项目特点
 
@@ -35,9 +35,9 @@ Mall4cloud 开源版使用 AGPLv3 协议。你可以按协议学习、研究、�
 
 闭源商用、企业私有化部署交付、微服务集群部署支持、更多商城版本、100% 源码交付、源码无加密、永久授权、多端适配、演示环境和售后支持属于商业授权或企业版本范围，可以通过 Mall4j 官网了解。
 
-- Mall4j 商城官网：[https://www.mall4j.com](https://www.mall4j.com)
-- 版本价格与功能对比：[https://www.mall4j.com/price/](https://www.mall4j.com/price/)
-- 客户案例：[https://www.mall4j.com/case/](https://www.mall4j.com/case/)
+- Mall4j 商城官网：[https://www.mall4ai.com](https://www.mall4ai.com)
+- 版本价格与功能对比：[https://www.mall4ai.com/price/](https://www.mall4ai.com/price/)
+- 客户案例：[https://www.mall4ai.com/case/](https://www.mall4ai.com/case/)
 
 ## 商业授权支持
 
@@ -158,6 +158,6 @@ pnpm run build:h5
 ## 提交反馈
 
 - mall4cloud开源技术QQ群：561496886
-- Mall4j 商城官网：[https://www.mall4j.com](https://www.mall4j.com)
+- Mall4j 商城官网：[https://www.mall4ai.com](https://www.mall4ai.com)
 
 ![Mall4cloud 开源技术交流群二维码](https://images.gitee.com/uploads/images/2021/1119/134157_dd977d46_5094767.png "Mall4cloud 开源技术交流群二维码")
