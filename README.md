@@ -39,10 +39,6 @@ Mall4cloud 开源版使用 AGPLv3 协议。你可以按协议学习、研究、�
 - 版本价格与功能对比：[https://www.mall4j.com/pricing/](https://www.mall4j.com/pricing/?c=g)
 - 客户案例：[https://www.mall4j.com/cases/](https://www.mall4j.com/cases/?c=g)
 
-## 商业授权支持
-
-![商务二维码](doc/img/readme/商务二维码.png)
-
 ## 开源版与企业项目
 
 | 场景 | 本仓库 | 企业项目 |
@@ -159,5 +155,3 @@ pnpm run build:h5
 
 - mall4cloud开源技术QQ群：561496886
 - Mall4j 商城官网：[https://www.mall4j.com](https://www.mall4j.com?c=g)
-
-![Mall4cloud 开源技术交流群二维码](https://images.gitee.com/uploads/images/2021/1119/134157_dd977d46_5094767.png "Mall4cloud 开源技术交流群二维码")
